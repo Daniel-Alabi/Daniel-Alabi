@@ -17,11 +17,11 @@ With a Ph.D. in Electrical & Computer Engineering from the University of Florida
 * 🎓 **B.Eng. in Electrical & Computer Engineering** — Federal University of Technology Minna
 * 🔬 Former **Senior Principal Scientist** at Normandeau Associates
 * 🔬 Former **Postdoctoral Research Associate** at the University of Florida
-* ✈️ FAA Part 107 Remote Pilot (Drone) *(remove if no longer current)*
+* ✈️ FAA Part 107 Remote Pilot (Drone)
 * 📚 Published researcher
 * 💡 U.S. Patent Inventor
 * 🌍 Chateaubriand Fellow
-* 🇺🇸 U.S. Permanent Resident
+
 
 ---
 
