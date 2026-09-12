@@ -228,7 +228,7 @@ https://www.researchgate.net/profile/Daniel-Alabi-3
 
 U.S. Patent Application
 
-Magnetic Non-Destructive Analysis System for Ultra-High-Performance Concrete
+Magnetic Non-Destructive Analysis System for Ultra-High Performance Concrete
 
 ---
 
